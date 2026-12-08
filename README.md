@@ -30,8 +30,8 @@ J'aime transformer des idées en solutions numériques, apprendre de nouvelles t
 - CSS3
 - JavaScript
 - PHP
-- DOM
-- Responsive Design
+
+
 
 ### 🗄️ Bases de données
 - MySQL
@@ -41,15 +41,12 @@ J'aime transformer des idées en solutions numériques, apprendre de nouvelles t
 - Gestion des données
 
 ### 💻 Programmation
-- Langage C
-- Java
-- Pascal
+- Langage c
 - Algorithmique
 - Programmation orientée objet
 
 ### 📱 Autres technologies
 - XML
-- Android (notions)
 - Git
 - GitHub
 
