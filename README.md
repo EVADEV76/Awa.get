@@ -1,138 +1,107 @@
-\<!-- README GitHub – Awa Badji -->
+# 👋 Bonjour, je suis Awa Badji
 
-\<h1 align="center">👋 Bonjour, je suis Awa Badji\</h1>
+### 💻 Développeuse Web & Mobile | Passionnée par les nouvelles technologies
 
-\<h3 align="center">
-&#x20; 💻 Développeuse Web & Mobile en formation | Passionnée par le numérique
-\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Bienvenue+sur+mon+GitHub+!;Je+construis+des+solutions+web.;J](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=2196F3\&center=true\&vCenter=true\&width=600\&lines=Bienvenue+sur+mon+GitHub+!;Je+construis+des+solutions+web.;J)'apprends%2C+je+code+et+j'innove.;Le+meilleur+reste+%C3%A0+venir+!" />
-\</p>
+🚀 Bienvenue sur mon univers GitHub !
 
 ---
 
-## 🚀 À propos de moi
+## 🌟 À PROPOS DE MOI
 
-Je suis **Awa Badji**, étudiante en développement Web et Mobile à l'UNCHK, passionnée par l'informatique, la programmation et les nouvelles technologies.
+Je suis **Awa Badji**, étudiante en Développement Web et Mobile à l'UNCHK, passionnée par l'informatique, la programmation et l'innovation numérique.
 
-Mon objectif est de concevoir des applications web et mobiles modernes, accessibles et performantes.
-
-J'aime apprendre de nouvelles technologies, relever des défis techniques et transformer des idées en projets concrets.
+J'aime transformer des idées en solutions numériques, apprendre de nouvelles technologies et relever des défis techniques.
 
 - 🎓 Formation : Développement Web et Mobile.
-- 💻 Domaine : Développement Front-end et Back-end.
-- 🌱 Actuellement en apprentissage : PHP, JavaScript, SQL et Java.
-- 🎯 Objectif : Devenir une développeuse Web et Mobile compétente.
-- 🤝 J'aime travailler en équipe et partager mes connaissances.
-- 📍 Sénégal.
+- 💻 Spécialité : Développement Front-end et Back-end.
+- 🌱 Apprentissage actuel : PHP, JavaScript, SQL, Java et C.
+- 🇸🇳 Localisation : Sénégal.
+- 🎯 Ambition : Devenir une développeuse Web et Mobile accomplie.
+- 🤝 Intérêt : Travail en équipe, projets collaboratifs et innovation.
 
-**Ma philosophie :** Apprendre chaque jour, coder avec passion et progresser avec détermination.
+**Ma devise :** Apprendre, créer, innover et évoluer chaque jour !
 
 ---
 
-## 🛠️ Mes compétences techniques
+## 🛠️ COMPÉTENCES TECHNIQUES
 
 ### 🌐 Développement Web
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,php](https://skillicons.dev/icons?i=html,css,js,php)" />
-\</p>
-
-- HTML5 : Structure des pages web.
-- CSS3 : Mise en forme et responsive design.
-- JavaScript : Interactivité et manipulation du DOM.
-- PHP : Développement côté serveur.
-- GET et POST : Échange de données avec les formulaires.
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- DOM
+- Responsive Design
 
 ### 🗄️ Bases de données
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\</p>
-
-- MySQL.
-- SQL.
-- Création et gestion de bases de données.
-- Requêtes SQL.
-- Manipulation des données.
+- MySQL
+- SQL
+- Modélisation des bases de données
+- Requêtes SQL
+- Gestion des données
 
 ### 💻 Programmation
-
-\<p> \<img src="[https://skillicons.dev/icons?i=c,java](https://skillicons.dev/icons?i=c,java)" /> \</p>
-
-- Langage C : Conditions, boucles, fonctions, tableaux et pointeurs.
-- Java : Programmation orientée objet, classes, méthodes et héritage.
-- Algorithmique : Variables, conditions, boucles et fonctions.
-- Pascal : Notions de programmation structurée.
+- Langage C
+- Java
+- Pascal
+- Algorithmique
+- Programmation orientée objet
 
 ### 📱 Autres technologies
-
-- XML.
-- Android : Notions de développement mobile.
-- Git et GitHub : Gestion et présentation de projets.
+- XML
+- Android (notions)
+- Git
+- GitHub
 
 ---
 
-## 📂 Mes projets et réalisations
+## 📂 MES PROJETS GITHUB
 
-Voici quelques travaux réalisés dans le cadre de mon apprentissage et de ma progression en programmation.
+### 🌐 1. Création de sites Web HTML & CSS
 
-### 1. 🌐 Projet HTML & CSS – Création de site Web
-
-**Description :**
-
-Création de pages Web avec HTML5 et CSS3. Travail sur la structure, les couleurs, les textes, les images et la mise en page.
+**Description :** Création de pages Web modernes avec une structure HTML et une mise en forme CSS. Travail sur les couleurs, les images, les formulaires et les mises en page.
 
 **Technologies :** HTML5, CSS3.
 
-🔗 [Voir le projet](LIEN_GITHUB_PROJET_HTML_CSS)
+🔗 [Découvrir le projet](LIEN_PROJET_HTML_CSS)
 
-### 2. 🎨 Projet JavaScript – Affichage de cartes
+### 🎨 2. Application JavaScript – Affichage de cartes
 
-**Description :**
+**Description :** Création d'une interface interactive avec JavaScript et manipulation du DOM pour afficher et organiser des cartes dynamiques.
 
-Réalisation d'une interface permettant d'afficher des cartes avec JavaScript. Utilisation du DOM pour manipuler les éléments HTML et rendre la page interactive.
+**Technologies :** HTML, CSS, JavaScript.
 
-**Technologies :** HTML, CSS, JavaScript, DOM.
+🔗 [Découvrir le projet](LIEN_PROJET_JAVASCRIPT)
 
-🔗 [Voir le projet](LIEN_GITHUB_PROJET_CARTES)
+### ⚙️ 3. PHP – Gestion des formulaires
 
-### 3. ⚙️ Projet PHP – Formulaires et traitement des données
-
-**Description :**
-
-Apprentissage du développement Back-end avec PHP. Utilisation des méthodes GET et POST pour récupérer et traiter les informations envoyées par les formulaires.
+**Description :** Traitement des formulaires et récupération des données envoyées par les utilisateurs avec les méthodes GET et POST.
 
 **Technologies :** PHP, HTML, MySQL.
 
-🔗 [Voir le projet](LIEN_GITHUB_PROJET_PHP)
+🔗 [Découvrir le projet](LIEN_PROJET_PHP)
 
-### 4. 🧮 Projet C – Algorithmique et programmation
+### 🧮 4. Programmation en langage C
 
-**Description :**
+**Description :** Exercices pratiques d'algorithmique et de programmation :
 
-Réalisation d'exercices pratiques pour développer la logique algorithmique :
-
-- Calcul de la factorielle.
-- Détermination de nombres pairs et impairs.
+- Calcul de factorielle.
+- Nombres pairs et impairs.
 - Recherche du maximum.
 - Manipulation des tableaux.
 - Calcul de variance.
 - Somme et produit de matrices.
-- Utilisation des fonctions et des pointeurs.
+- Fonctions et pointeurs.
 
-**Technologie :** Langage C.
+**Technologie :** C.
 
-🔗 [Voir le projet](LIEN_GITHUB_PROJET_C)
+🔗 [Découvrir le projet](LIEN_PROJET_C)
 
-### 5. ☕ Projet Java – Programmation orientée objet
+### ☕ 5. Programmation orientée objet avec Java
 
-**Description :**
+**Description :** Mise en pratique des concepts de la programmation orientée objet :
 
-Mise en pratique des concepts fondamentaux de la programmation orientée objet :
-
-- Création de classes et d'objets.
+- Classes et objets.
 - Constructeurs et méthodes.
 - Encapsulation.
 - Héritage.
@@ -141,73 +110,68 @@ Mise en pratique des concepts fondamentaux de la programmation orientée objet :
 
 **Technologie :** Java.
 
-🔗 [Voir le projet](LIEN_GITHUB_PROJET_JAVA)
+🔗 [Découvrir le projet](LIEN_PROJET_JAVA)
 
-### 6. 🗄️ Projet SQL – Gestion des bases de données
+### 🗄️ 6. Gestion des bases de données SQL
 
-**Description :**
+**Description :** Conception et manipulation de bases de données relationnelles, création de tables et utilisation des requêtes SQL.
 
-Apprentissage de la conception et de la manipulation des bases de données relationnelles.
+**Technologies :** MySQL, SQL.
 
-- Création de bases de données.
-- Création de tables.
-- Clés primaires et étrangères.
-- Requêtes SQL.
-- Gestion des informations.
-
-**Technologie :** MySQL, SQL.
-
-🔗 [Voir le projet](LIEN_GITHUB_PROJET_SQL)
+🔗 [Découvrir le projet](LIEN_PROJET_SQL)
 
 ---
 
-## 📚 Ce que j'apprends actuellement
+## 📚 ACTUELLEMENT EN APPRENTISSAGE
 
 - Développement Web Front-end.
 - Développement Back-end avec PHP.
-- JavaScript et manipulation du DOM.
-- Gestion des bases de données avec MySQL.
+- JavaScript avancé et DOM.
+- Gestion des bases de données MySQL.
 - Programmation orientée objet avec Java.
-- Développement mobile.
-- Amélioration de mes compétences en algorithmique.
+- Développement d'applications mobiles.
+- Algorithmique et structures de données.
 
 ---
 
-## 🎯 Mes objectifs
+## 🎯 MES OBJECTIFS
 
-- Créer des applications Web modernes et dynamiques.
+- Concevoir des applications Web modernes.
 - Développer des applications mobiles.
-- Maîtriser le développement Front-end et Back-end.
-- Réaliser des projets personnels innovants.
+- Approfondir mes connaissances en PHP et JavaScript.
+- Maîtriser les bases de données.
+- Construire des projets personnels innovants.
 - Participer à des projets collaboratifs.
-- Évoluer vers une carrière professionnelle dans le développement informatique.
+- Évoluer professionnellement dans le domaine du développement informatique.
 
 ---
 
-## 🌍 Langues
+## 🌍 LANGUES
 
 - 🇫🇷 Français : Intermédiaire.
 - 🇸🇳 Langues nationales : À compléter.
 
 ---
 
-## 📫 Me contacter
+## 📊 STATISTIQUES GITHUB
 
-- 📍 Sénégal.
-- 💻 GitHub : [Mon profil GitHub](https://github.com/TON-USERNAME)
-- 💼 LinkedIn : [Mon profil LinkedIn](LIEN_LINKEDIN)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TON-USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TON-USERNAME&layout=compact&theme=tokyonight)
 
 ---
 
-\<h3 align="center">
-&#x20; ⭐ Merci de visiter mon profil GitHub !
-\</h3>
+## 📫 ME CONTACTER
 
-\<p align="center">
-&#x20; \<i>« Chaque ligne de code est une occasion d'apprendre, de créer et d'innover. »\</i>
-\</p>
+- 📍 Sénégal
+- 💻 GitHub : [Mon profil GitHub](https://github.com/TON-USERNAME)
+- 💼 LinkedIn : [Mon profil LinkedIn](LIEN_LINKEDIN)
+- 📧 Email : awab74490@gmail.com
 
-\<p align="center">
-&#x20; 🚀 Let's build something amazing together!
-\</p>
+---
 
+## ⭐ MERCI DE VISITER MON PROFIL !
+
+*« Chaque ligne de code est une nouvelle opportunité d'apprendre, de créer et d'innover. »*
+
+**🚀 Let's build something amazing together!**
